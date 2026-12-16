@@ -390,12 +390,15 @@
   .footer-links a:hover { color: var(--gold); }
 
   /* ---------- Family Scam Safety Kits ---------- */
-  .kits-section { padding: 120px 48px; border-top: 1px solid var(--border); }
+  .kits-section { padding: 120px 48px; border-top: 1px solid var(--border); scroll-margin-top: 120px; }
   .kits-intro { max-width: 640px; font-size: 0.8rem; line-height: 1.9; color: var(--text-muted); margin-bottom: 40px; }
   .kits-inside { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 56px; }
   .kits-inside li { font-size: 0.6rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); border: 1px solid var(--border); padding: 10px 16px; }
-  .kits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2px; }
-  .kit-card { background: var(--surface); border: 1px solid var(--border); padding: 32px; text-decoration: none; color: var(--text); display: flex; flex-direction: column; position: relative; overflow: hidden; transition: background 0.3s; }
+  .kits-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px; }
+  @media (max-width: 1280px) { .kits-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 960px) { .kits-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .kits-grid { grid-template-columns: 1fr; } }
+  .kit-card { background: var(--surface); border: 1px solid var(--border); padding: 28px 24px; text-decoration: none; color: var(--text); display: flex; flex-direction: column; position: relative; overflow: hidden; transition: background 0.3s; }
   .kit-card:hover { background: var(--surface2); }
   .kit-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1px; background: linear-gradient(to right, var(--gold), transparent); opacity: 0; transition: opacity 0.4s; }
   .kit-card:hover::after { opacity: 1; }
