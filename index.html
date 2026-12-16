@@ -389,6 +389,29 @@
 
   .footer-links a:hover { color: var(--gold); }
 
+  /* ---------- Family Scam Safety Kits ---------- */
+  .kits-section { padding: 120px 48px; border-top: 1px solid var(--border); scroll-margin-top: 120px; }
+  .kits-intro { max-width: 640px; font-size: 0.8rem; line-height: 1.9; color: var(--text-muted); margin-bottom: 40px; }
+  .kits-inside { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 56px; }
+  .kits-inside li { font-size: 0.6rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); border: 1px solid var(--border); padding: 10px 16px; }
+  .kits-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px; }
+  @media (max-width: 1280px) { .kits-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 960px) { .kits-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .kits-grid { grid-template-columns: 1fr; } }
+  .kit-card { background: var(--surface); border: 1px solid var(--border); padding: 28px 24px; text-decoration: none; color: var(--text); display: flex; flex-direction: column; position: relative; overflow: hidden; transition: background 0.3s; }
+  .kit-card:hover { background: var(--surface2); }
+  .kit-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1px; background: linear-gradient(to right, var(--gold), transparent); opacity: 0; transition: opacity 0.4s; }
+  .kit-card:hover::after { opacity: 1; }
+  .kit-card-img { width: 100%; height: auto; display: block; margin-bottom: 28px; border: 1px solid var(--border); }
+  .kit-card-status { font-size: 0.55rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+  .kit-card-name { font-family: 'Cormorant Garamond', serif; font-size: 1.7rem; font-weight: 300; line-height: 1.1; margin-bottom: 12px; }
+  .kit-card-name em { font-style: italic; color: var(--gold-light); }
+  .kit-card-desc { font-size: 0.72rem; line-height: 1.8; color: var(--text-muted); margin-bottom: 24px; flex-grow: 1; }
+  .kit-card-link { font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); display: flex; align-items: center; gap: 10px; }
+  .kit-card-link::after { content: '\2192'; transition: transform 0.3s; }
+  .kit-card:hover .kit-card-link::after { transform: translateX(4px); }
+  .kits-note { margin-top: 32px; font-size: 0.65rem; line-height: 1.8; color: var(--text-dim); max-width: 720px; }
+
   @media (max-width: 768px) {
     nav { padding: 20px 24px; } .nav-logo-img { height: 80px; }
     .nav-links { display: none; }
@@ -396,6 +419,8 @@
     .section { padding: 80px 24px; }
     .apps-grid { grid-template-columns: 1fr; }
     .about-section { padding: 80px 24px; }
+    .kits-section { padding: 80px 24px; }
+    .kit-card { padding: 24px; }
     .about-inner { grid-template-columns: 1fr; gap: 40px; }
     footer { padding: 40px 24px; flex-direction: column; text-align: center; } .footer-logo-img { height: 80px; }
     .footer-links { justify-content: center; }
@@ -408,6 +433,7 @@
   <a href="/" class="nav-logo"><img src="/brand/logo-horizontal-web.png?v=2" alt="DJ&amp;A Digital Studio" class="nav-logo-img"></a>
   <ul class="nav-links">
     <li><a href="#apps">Apps</a></li>
+    <li><a href="#scam-kits">Scam Kits</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="/support/">Support</a></li>
     <li><a href="/contact/">Contact</a></li>
@@ -447,6 +473,57 @@
   </div>
 </section>
 
+<section class="kits-section" id="scam-kits">
+  <p class="section-eyebrow">Printable Kits</p>
+  <h2 class="section-title">Family Scam<br><em>Safety Kit.</em></h2>
+  <p class="kits-intro">A printable kit your family works through together in one evening. Each country has its own edition, with local scam examples and contact details checked against official sources in December 2026.</p>
+  <ul class="kits-inside">
+    <li>Family safe word cards</li>
+    <li>Spot a scam</li>
+    <li>A scam text, explained</li>
+    <li>15-minute safety check-up</li>
+    <li>If you’ve been scammed</li>
+  </ul>
+  <div class="kits-grid">
+    <a href="https://www.etsy.com/listing/4641095802" class="kit-card" target="_blank" rel="noopener">
+      <img src="/brand/scam-kits/cover-nz.jpg" alt="Cover of the Family Scam Safety Kit, New Zealand edition" class="kit-card-img" width="600" height="849" loading="lazy">
+      <p class="kit-card-status">◈ Available now · A4</p>
+      <h3 class="kit-card-name">New Zealand <em>edition</em></h3>
+      <p class="kit-card-desc">With Netsafe, the 7726 spam text line, IDCARE and NZ Police contacts.</p>
+      <span class="kit-card-link">Buy on Etsy</span>
+    </a>
+    <a href="https://www.etsy.com/listing/4641573079" class="kit-card" target="_blank" rel="noopener">
+      <img src="/brand/scam-kits/cover-au.jpg" alt="Cover of the Family Scam Safety Kit, Australian edition" class="kit-card-img" width="600" height="849" loading="lazy">
+      <p class="kit-card-status">◈ Available now · A4</p>
+      <h3 class="kit-card-name">Australian <em>edition</em></h3>
+      <p class="kit-card-desc">With Scamwatch, ReportCyber, 1300 CYBER1 and IDCARE contacts.</p>
+      <span class="kit-card-link">Buy on Etsy</span>
+    </a>
+    <a href="https://www.etsy.com/listing/4641586507" class="kit-card" target="_blank" rel="noopener">
+      <img src="/brand/scam-kits/cover-us.jpg" alt="Cover of the Family Scam Safety Kit, US edition" class="kit-card-img" width="600" height="776" loading="lazy">
+      <p class="kit-card-status">◈ Available now · US Letter</p>
+      <h3 class="kit-card-name">US <em>edition</em></h3>
+      <p class="kit-card-desc">With the FTC, IdentityTheft.gov, the FBI’s IC3 and AARP’s fraud helpline.</p>
+      <span class="kit-card-link">Buy on Etsy</span>
+    </a>
+    <a href="https://www.etsy.com/listing/4641594626" class="kit-card" target="_blank" rel="noopener">
+      <img src="/brand/scam-kits/cover-ca.jpg" alt="Cover of the Family Scam Safety Kit, Canadian edition" class="kit-card-img" width="600" height="776" loading="lazy">
+      <p class="kit-card-status">◈ Available now · Letter</p>
+      <h3 class="kit-card-name">Canadian <em>edition</em></h3>
+      <p class="kit-card-desc">With the Canadian Anti-Fraud Centre, the 7726 spam line and the RCMP’s online reporting site.</p>
+      <span class="kit-card-link">Buy on Etsy</span>
+    </a>
+    <a href="https://www.etsy.com/listing/4641602788" class="kit-card" target="_blank" rel="noopener">
+      <img src="/brand/scam-kits/cover-uk.jpg" alt="Cover of the Family Scam Safety Kit, UK edition" class="kit-card-img" width="600" height="849" loading="lazy">
+      <p class="kit-card-status">◈ Available now · A4</p>
+      <h3 class="kit-card-name">UK <em>edition</em></h3>
+      <p class="kit-card-desc">With Report Fraud, Police Scotland, the 7726 spam line and 159.</p>
+      <span class="kit-card-link">Buy on Etsy</span>
+    </a>
+  </div>
+  <p class="kits-note">Sold through our Etsy shop, DJADigitalStudio, for secure checkout and an instant PDF download. Etsy shows the price in your own currency. General information only, not legal or financial advice.</p>
+</section>
+
 <section class="about-section" id="about">
   <div class="about-inner">
     <div>
@@ -469,6 +546,7 @@
   </div>
   <ul class="footer-links">
     <li><a href="#apps">Apps</a></li>
+    <li><a href="#scam-kits">Scam Kits</a></li>
     <li><a href="/support/">Support</a></li>
     <li><a href="/contact/">Contact</a></li>
     <li><a href="/privacy.html">Privacy</a></li>
